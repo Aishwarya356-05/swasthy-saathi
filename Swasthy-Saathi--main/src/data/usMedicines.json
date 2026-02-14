@@ -1,0 +1,134 @@
+[
+    {
+        "name": "Acetaminophen",
+        "brand": "Tylenol",
+        "generic": "Acetaminophen",
+        "category": "Analgesic/Antipyretic",
+        "uses": [
+            "Pain relief",
+            "Fever",
+            "Headache"
+        ],
+        "dosage": "325-1000mg",
+        "frequency": "Every 4-6 hours",
+        "maxDaily": "3000mg",
+        "sideEffects": [
+            "Nausea",
+            "Rare: liver damage with overdose"
+        ],
+        "warnings": [
+            "Don't exceed daily limit",
+            "Avoid alcohol"
+        ]
+    },
+    {
+        "name": "Ibuprofen",
+        "brand": "Advil / Motrin",
+        "generic": "Ibuprofen",
+        "category": "NSAID",
+        "uses": [
+            "Pain",
+            "Inflammation",
+            "Fever",
+            "Arthritis"
+        ],
+        "dosage": "200-400mg",
+        "frequency": "Every 4-6 hours",
+        "maxDaily": "1200mg (OTC)",
+        "sideEffects": [
+            "Stomach pain",
+            "Heartburn",
+            "Drowsiness"
+        ],
+        "warnings": [
+            "Take with food",
+            "Avoid if pregnant",
+            "Not for children under 6 months"
+        ]
+    },
+    {
+        "name": "Amoxicillin",
+        "brand": "Amoxil",
+        "generic": "Amoxicillin",
+        "category": "Antibiotic",
+        "uses": [
+            "Bacterial infections",
+            "Ear infections",
+            "UTI"
+        ],
+        "dosage": "250-500mg",
+        "frequency": "Every 8 hours",
+        "duration": "7-14 days",
+        "sideEffects": [
+            "Diarrhea",
+            "Nausea",
+            "Rash"
+        ],
+        "warnings": [
+            "Complete full course",
+            "Check for penicillin allergy"
+        ]
+    },
+    {
+        "name": "Lisinopril",
+        "brand": "Zestril / Prinivil",
+        "generic": "Lisinopril",
+        "category": "ACE Inhibitor",
+        "uses": [
+            "High blood pressure",
+            "Heart failure"
+        ],
+        "dosage": "10-40mg",
+        "frequency": "Once daily",
+        "sideEffects": [
+            "Dry cough",
+            "Dizziness",
+            "Headache"
+        ],
+        "warnings": [
+            "Don't use if pregnant",
+            "Monitor kidney function"
+        ]
+    },
+    {
+        "name": "Metformin",
+        "brand": "Glucophage",
+        "generic": "Metformin HCl",
+        "category": "Antidiabetic",
+        "uses": [
+            "Type 2 Diabetes"
+        ],
+        "dosage": "500-2000mg",
+        "frequency": "With meals, 1-2 times daily",
+        "sideEffects": [
+            "Nausea",
+            "Diarrhea",
+            "Stomach upset"
+        ],
+        "warnings": [
+            "Take with food",
+            "Monitor blood sugar"
+        ]
+    },
+    {
+        "name": "Omeprazole",
+        "brand": "Prilosec",
+        "generic": "Omeprazole",
+        "category": "Proton Pump Inhibitor",
+        "uses": [
+            "Heartburn",
+            "GERD",
+            "Stomach ulcers"
+        ],
+        "dosage": "20mg",
+        "frequency": "Once daily before breakfast",
+        "sideEffects": [
+            "Headache",
+            "Stomach pain",
+            "Nausea"
+        ],
+        "warnings": [
+            "Don't use long-term without doctor advice"
+        ]
+    }
+]

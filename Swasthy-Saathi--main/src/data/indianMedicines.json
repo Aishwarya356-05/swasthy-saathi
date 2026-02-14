@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Paracetamol",
+    "brand": "Crocin / Dolo 650",
+    "generic": "Acetaminophen",
+    "category": "Analgesic/Antipyretic",
+    "uses": ["Fever", "Headache", "Body pain", "Cold & Flu"],
+    "dosage": "500-1000mg",
+    "frequency": "Every 4-6 hours",
+    "maxDaily": "4000mg",
+    "sideEffects": ["Nausea", "Stomach upset", "Rare: liver damage with overdose"],
+    "warnings": ["Avoid alcohol", "Don't exceed daily limit", "Consult doctor if pregnant"]
+  },
+  {
+    "name": "Azithromycin",
+    "brand": "Azee / Zithromax",
+    "generic": "Azithromycin",
+    "category": "Antibiotic",
+    "uses": ["Respiratory infections", "Ear infections", "Skin infections"],
+    "dosage": "500mg Day 1, then 250mg/day",
+    "frequency": "Once daily",
+    "duration": "3-5 days",
+    "sideEffects": ["Diarrhea", "Nausea", "Abdominal pain"],
+    "warnings": ["Complete full course", "Take 1 hour before or 2 hours after meals"]
+  },
+  {
+    "name": "Omeprazole",
+    "brand": "Omez / Prilosec",
+    "generic": "Omeprazole",
+    "category": "Proton Pump Inhibitor",
+    "uses": ["Acidity", "GERD", "Stomach ulcers"],
+    "dosage": "20mg",
+    "frequency": "Once daily before breakfast",
+    "sideEffects": ["Headache", "Nausea", "Diarrhea"],
+    "warnings": ["Take 30 min before meals", "Don't use long-term without doctor advice"]
+  },
+  {
+    "name": "Metformin",
+    "brand": "Glycomet / Glumet",
+    "generic": "Metformin HCl",
+    "category": "Antidiabetic",
+    "uses": ["Type 2 Diabetes", "PCOS"],
+    "dosage": "500-1000mg",
+    "frequency": "Twice daily with meals",
+    "sideEffects": ["Nausea", "Diarrhea", "Metallic taste"],
+    "warnings": ["Take with food", "Monitor blood sugar", "Avoid excessive alcohol"]
+  },
+  {
+    "name": "Amlodipine",
+    "brand": "Amlong / Norvasc",
+    "generic": "Amlodipine Besylate",
+    "category": "Calcium Channel Blocker",
+    "uses": ["High blood pressure", "Angina"],
+    "dosage": "5-10mg",
+    "frequency": "Once daily",
+    "sideEffects": ["Swelling in ankles", "Headache", "Dizziness"],
+    "warnings": ["Don't stop suddenly", "Monitor blood pressure regularly"]
+  },
+  {
+    "name": "Cetirizine",
+    "brand": "Cetzine / Alerid",
+    "generic": "Cetirizine HCl",
+    "category": "Antihistamine",
+    "uses": ["Allergies", "Hay fever", "Itching", "Hives"],
+    "dosage": "10mg",
+    "frequency": "Once daily",
+    "sideEffects": ["Drowsiness", "Dry mouth", "Fatigue"],
+    "warnings": ["May cause drowsiness", "Avoid driving if drowsy"]
+  },
+  {
+    "name": "Amoxicillin",
+    "brand": "Mox / Novamox",
+    "generic": "Amoxicillin",
+    "category": "Antibiotic",
+    "uses": ["Bacterial infections", "Pneumonia", "Bronchitis", "UTI"],
+    "dosage": "250-500mg",
+    "frequency": "Every 8 hours",
+    "duration": "7-14 days",
+    "sideEffects": ["Diarrhea", "Nausea", "Rash", "Yeast infections"],
+    "warnings": ["Complete full course", "Take with food", "Check for penicillin allergy"]
+  },
+  {
+    "name": "Pantoprazole",
+    "brand": "Pan D / Pantop",
+    "generic": "Pantoprazole",
+    "category": "Proton Pump Inhibitor",
+    "uses": ["Acid reflux", "Gastric ulcers", "GERD"],
+    "dosage": "40mg",
+    "frequency": "Once daily before breakfast",
+    "sideEffects": ["Headache", "Diarrhea", "Nausea"],
+    "warnings": ["Don't crush tablet", "Take on empty stomach"]
+  }
+]

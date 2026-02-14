@@ -1,0 +1,163 @@
+{
+    "hemoglobin": {
+        "male": {
+            "min": 13.5,
+            "max": 17.5,
+            "unit": "g/dL"
+        },
+        "female": {
+            "min": 12.0,
+            "max": 15.5,
+            "unit": "g/dL"
+        },
+        "child": {
+            "min": 11.0,
+            "max": 14.5,
+            "unit": "g/dL"
+        }
+    },
+    "glucose_fasting": {
+        "adult": {
+            "min": 70,
+            "max": 99,
+            "unit": "mg/dL"
+        }
+    },
+    "glucose_random": {
+        "adult": {
+            "min": 70,
+            "max": 140,
+            "unit": "mg/dL"
+        }
+    },
+    "hba1c": {
+        "adult": {
+            "min": 4.0,
+            "max": 5.6,
+            "unit": "%"
+        }
+    },
+    "wbc": {
+        "adult": {
+            "min": 4500,
+            "max": 11000,
+            "unit": "/μL"
+        },
+        "child": {
+            "min": 5000,
+            "max": 15000,
+            "unit": "/μL"
+        }
+    },
+    "rbc": {
+        "male": {
+            "min": 4.7,
+            "max": 6.1,
+            "unit": "million/μL"
+        },
+        "female": {
+            "min": 4.2,
+            "max": 5.4,
+            "unit": "million/μL"
+        }
+    },
+    "platelets": {
+        "adult": {
+            "min": 150000,
+            "max": 450000,
+            "unit": "/μL"
+        }
+    },
+    "cholesterol_total": {
+        "adult": {
+            "min": 125,
+            "max": 200,
+            "unit": "mg/dL"
+        }
+    },
+    "cholesterol_hdl": {
+        "male": {
+            "min": 40,
+            "max": 60,
+            "unit": "mg/dL"
+        },
+        "female": {
+            "min": 50,
+            "max": 60,
+            "unit": "mg/dL"
+        }
+    },
+    "cholesterol_ldl": {
+        "adult": {
+            "min": 0,
+            "max": 100,
+            "unit": "mg/dL"
+        }
+    },
+    "triglycerides": {
+        "adult": {
+            "min": 0,
+            "max": 150,
+            "unit": "mg/dL"
+        }
+    },
+    "blood_pressure_systolic": {
+        "adult": {
+            "min": 90,
+            "max": 120,
+            "unit": "mmHg"
+        }
+    },
+    "blood_pressure_diastolic": {
+        "adult": {
+            "min": 60,
+            "max": 80,
+            "unit": "mmHg"
+        }
+    },
+    "vitamin_d": {
+        "adult": {
+            "min": 30,
+            "max": 100,
+            "unit": "ng/mL"
+        }
+    },
+    "vitamin_b12": {
+        "adult": {
+            "min": 200,
+            "max": 900,
+            "unit": "pg/mL"
+        }
+    },
+    "tsh": {
+        "adult": {
+            "min": 0.4,
+            "max": 4.0,
+            "unit": "mIU/L"
+        }
+    },
+    "creatinine": {
+        "male": {
+            "min": 0.7,
+            "max": 1.3,
+            "unit": "mg/dL"
+        },
+        "female": {
+            "min": 0.6,
+            "max": 1.1,
+            "unit": "mg/dL"
+        }
+    },
+    "uric_acid": {
+        "male": {
+            "min": 3.4,
+            "max": 7.0,
+            "unit": "mg/dL"
+        },
+        "female": {
+            "min": 2.4,
+            "max": 6.0,
+            "unit": "mg/dL"
+        }
+    }
+}

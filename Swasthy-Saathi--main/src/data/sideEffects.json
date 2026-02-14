@@ -1,0 +1,133 @@
+{
+    "paracetamol": {
+        "common": [
+            "Nausea",
+            "Stomach upset"
+        ],
+        "uncommon": [
+            "Rash",
+            "Itching"
+        ],
+        "rare": [
+            "Liver damage (overdose)",
+            "Allergic reaction",
+            "Blood disorders"
+        ]
+    },
+    "ibuprofen": {
+        "common": [
+            "Stomach pain",
+            "Heartburn",
+            "Nausea"
+        ],
+        "uncommon": [
+            "Drowsiness",
+            "Dizziness",
+            "Headache"
+        ],
+        "rare": [
+            "Stomach ulcer",
+            "Kidney problems",
+            "Heart issues with long-term use"
+        ]
+    },
+    "amoxicillin": {
+        "common": [
+            "Diarrhea",
+            "Nausea",
+            "Skin rash"
+        ],
+        "uncommon": [
+            "Vomiting",
+            "Yeast infections",
+            "Headache"
+        ],
+        "rare": [
+            "Severe allergic reaction",
+            "Liver problems",
+            "Seizures"
+        ]
+    },
+    "azithromycin": {
+        "common": [
+            "Diarrhea",
+            "Nausea",
+            "Abdominal pain"
+        ],
+        "uncommon": [
+            "Headache",
+            "Dizziness",
+            "Vomiting"
+        ],
+        "rare": [
+            "Heart rhythm changes",
+            "Liver problems",
+            "Severe allergic reaction"
+        ]
+    },
+    "metformin": {
+        "common": [
+            "Nausea",
+            "Diarrhea",
+            "Stomach upset",
+            "Metallic taste"
+        ],
+        "uncommon": [
+            "Vitamin B12 deficiency",
+            "Weakness"
+        ],
+        "rare": [
+            "Lactic acidosis",
+            "Liver problems"
+        ]
+    },
+    "omeprazole": {
+        "common": [
+            "Headache",
+            "Nausea",
+            "Diarrhea"
+        ],
+        "uncommon": [
+            "Dizziness",
+            "Stomach pain",
+            "Constipation"
+        ],
+        "rare": [
+            "Vitamin B12 deficiency",
+            "Bone fractures with long-term use",
+            "Kidney problems"
+        ]
+    },
+    "cetirizine": {
+        "common": [
+            "Drowsiness",
+            "Dry mouth",
+            "Fatigue"
+        ],
+        "uncommon": [
+            "Headache",
+            "Stomach pain"
+        ],
+        "rare": [
+            "Allergic reaction",
+            "Liver problems"
+        ]
+    },
+    "amlodipine": {
+        "common": [
+            "Swelling in ankles",
+            "Headache",
+            "Dizziness"
+        ],
+        "uncommon": [
+            "Nausea",
+            "Fatigue",
+            "Flushing"
+        ],
+        "rare": [
+            "Chest pain",
+            "Irregular heartbeat",
+            "Liver problems"
+        ]
+    }
+}

@@ -1,0 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: #007AFF;
+    --primary-light: #5AC8FA;
+    --success: #34C759;
+    --warning: #FF9500;
+    --danger: #FF3B30;
+
+    /* Light Theme */
+    --background: #F2F2F7;
+    --background-secondary: #FFFFFF;
+    --card-bg: rgba(255, 255, 255, 0.72);
+    --text: #1C1C1E;
+    --text-secondary: #8E8E93;
+
+    /* Glassmorphism */
+    --glass-bg: rgba(255, 255, 255, 0.65);
+    --glass-border: rgba(255, 255, 255, 0.35);
+    --glass-shadow: 0 8px 32px rgba(31, 38, 135, 0.12);
+
+    /* Gradient */
+    --gradient-start: #667eea;
+    --gradient-end: #764ba2;
+  }
+
+  .dark {
+    --background: #000000;
+    --background-secondary: #1C1C1E;
+    --card-bg: rgba(28, 28, 30, 0.72);
+    --text: #F5F5F7;
+    --text-secondary: #98989D;
+
+    --glass-bg: rgba(28, 28, 30, 0.65);
+    --glass-border: rgba(255, 255, 255, 0.08);
+    --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+
+    --gradient-start: #4361ee;
+    --gradient-end: #7209b7;
+  }
+
+  body {
+    background: var(--background);
+    color: var(--text);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    transition: background-color 0.4s ease, color 0.4s ease;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Subtle gradient background */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background:
+      radial-gradient(ellipse at 20% 50%, rgba(0, 122, 255, 0.08) 0%, transparent 50%),
+      radial-gradient(ellipse at 80% 20%, rgba(90, 200, 250, 0.06) 0%, transparent 50%),
+      radial-gradient(ellipse at 50% 80%, rgba(118, 75, 162, 0.06) 0%, transparent 50%);
+    pointer-events: none;
+  }
+
+  .dark body::before,
+  body.dark::before {
+    background:
+      radial-gradient(ellipse at 20% 50%, rgba(0, 122, 255, 0.12) 0%, transparent 50%),
+      radial-gradient(ellipse at 80% 20%, rgba(67, 97, 238, 0.08) 0%, transparent 50%),
+      radial-gradient(ellipse at 50% 80%, rgba(114, 9, 183, 0.08) 0%, transparent 50%);
+  }
+}
+
+@layer components {
+
+  /* ─── Glassmorphism Card ─── */
+  .glass {
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    box-shadow: var(--glass-shadow);
+    transition: all 0.3s ease;
+  }
+
+  .glass:hover {
+    box-shadow: 0 12px 40px rgba(0, 122, 255, 0.12);
+    transform: translateY(-2px);
+  }
+
+  /* ─── Glassmorphism Navbar ─── */
+  .glass-nav {
+    background: var(--glass-bg);
+    backdrop-filter: blur(24px) saturate(200%);
+    -webkit-backdrop-filter: blur(24px) saturate(200%);
+    border-bottom: 1px solid var(--glass-border);
+    box-shadow: 0 1px 20px rgba(0, 0, 0, 0.06);
+  }
+
+  /* ─── Legacy glass-morphism class (keep for backward compat) ─── */
+  .glass-morphism {
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+  }
+
+  /* ─── Chat Bubbles ─── */
+  .chat-bubble-user {
+    @apply bg-primary text-white rounded-2xl rounded-tr-sm p-4 max-w-[80%] self-end;
+  }
+
+  .chat-bubble-ai {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    @apply text-text rounded-2xl rounded-tl-sm p-4 max-w-[80%] self-start;
+  }
+
+  /* ─── Voice Button ─── */
+  .voice-btn {
+    @apply w-16 h-16 rounded-full bg-primary text-white flex items-center justify-center shadow-lg hover:scale-105 transition-transform;
+  }
+
+  /* ─── Emergency Button ─── */
+  .emergency-btn {
+    @apply bg-danger text-white px-6 py-3 rounded-full font-semibold shadow-lg animate-pulse hover:bg-opacity-90;
+  }
+
+  /* ─── Theme Toggle ─── */
+  .theme-toggle-btn {
+    position: relative;
+    width: 56px;
+    height: 28px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #FFD60A, #FF9500);
+    border: none;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    overflow: hidden;
+  }
+
+  .dark .theme-toggle-btn {
+    background: linear-gradient(135deg, #1C1C3E, #2D2B55);
+  }
+
+  .theme-toggle-btn .toggle-circle {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #FFFFFF;
+    transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  }
+
+  .dark .theme-toggle-btn .toggle-circle {
+    left: 31px;
+    background: #2C2C4A;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  }
+
+  /* ─── Gradient Text ─── */
+  .gradient-text {
+    background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* ─── Feature Card Hover Glow ─── */
+  .feature-card {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .feature-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 20px;
+    background: linear-gradient(135deg, transparent 40%, rgba(0, 122, 255, 0.04) 100%);
+    opacity: 0;
+    transition: opacity 0.3s;
+    pointer-events: none;
+  }
+
+  .feature-card:hover::before {
+    opacity: 1;
+  }
+
+  /* ─── Wave Animation ─── */
+  .wave-animation {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+  }
+
+  .wave-animation span {
+    display: inline-block;
+    width: 4px;
+    height: 20px;
+    border-radius: 4px;
+    background: currentColor;
+    animation: wave 1.2s ease-in-out infinite;
+  }
+
+  .wave-animation span:nth-child(2) {
+    animation-delay: 0.2s;
+  }
+
+  .wave-animation span:nth-child(3) {
+    animation-delay: 0.4s;
+  }
+}
+
+/* ─── Scrollbar Styling ─── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(136, 136, 136, 0.3);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(136, 136, 136, 0.5);
+}
